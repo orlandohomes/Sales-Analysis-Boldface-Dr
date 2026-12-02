@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Analysis | 11658 Boldface Dr, Orlando FL 32832</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0C1D2F;--gold:#C9A227;--ink:#191919;--ink2:#5b6470;--line:#e3e6ea;--bg:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;background:#fff}
+header{background:linear-gradient(135deg,#0C1D2F 0%,#16314f 100%);color:#fff;padding:36px 44px 30px;border-bottom:4px solid var(--gold)}
+header .eyebrow{color:var(--gold);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+header h1{margin:6px 0 2px;font-size:30px;font-weight:700}
+header .sub{color:#c8d1dc;font-size:15px}
+header .meta{margin-top:16px;font-size:12.5px;color:#aab6c4}
+section{padding:30px 44px;border-bottom:1px solid var(--line)}
+h2{font-size:19px;margin:0 0 4px;color:var(--navy)}
+h2 .num{color:var(--gold);margin-right:8px}
+.lead{color:var(--ink2);margin:0 0 18px}
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.tile.main{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tile .k{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);font-weight:600}
+.tile.main .k{color:var(--gold)}
+.tile .v{font-size:26px;font-weight:700;margin-top:4px;line-height:1.2}
+.tile .s{font-size:12.5px;color:var(--ink2);margin-top:4px}
+.tile.main .s{color:#c8d1dc}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.facts{width:100%;border-collapse:collapse}
+.facts td{padding:7px 0;border-bottom:1px solid var(--line)}
+.facts td:first-child{color:var(--ink2);width:48%}
+.facts td:last-child{font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.stat{background:var(--bg);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:22px;font-weight:700;color:var(--navy)}
+.stat .k{font-size:12px;color:var(--ink2)}
+table.comps{width:100%;border-collapse:collapse;font-size:12.3px}
+table.comps th{background:var(--navy);color:#fff;font-weight:500;padding:8px 6px;text-align:left;font-size:11.5px}
+table.comps td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.comps tr.four td{background:#eef5fd}
+table.comps tr.sold td{background:#eafaf5}
+table.comps tr.subject td{background:#fff8e1;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
+.r{text-align:right}.c{text-align:center}
+.mls{color:var(--ink2);font-size:11px}
+.note{color:var(--ink2);font-size:11.5px;max-width:210px}
+.pill{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:600}
+.p-act{background:#e6eefb;color:#1b4f99}.p-sold{background:#d9f5ec;color:#0b6b54}.p-subj{background:var(--gold);color:var(--navy)}
+.chart{border:1px solid var(--line);border-radius:10px;padding:16px 14px 6px;margin-top:8px}
+svg{width:100%;height:auto;display:block;font-family:Poppins,Arial,sans-serif}
+svg .lbl{font-size:12px;fill:#191919}
+svg .val{font-size:12px;fill:#191919;font-weight:600}
+svg .tick{font-size:11px;fill:#666}
+svg .ann{font-size:11.5px;fill:#444}
+svg .ann.b{font-weight:700;fill:#0C1D2F}
+svg .grid{stroke:#e9ecef;stroke-width:1}
+svg g:hover circle[r="6"],svg g:hover rect[rx]{opacity:.8}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:12px;color:var(--ink2);margin:4px 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.legend i.star{background:var(--gold);border:1.5px solid var(--navy);border-radius:50%}
+.callouts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.callout{border-left:4px solid var(--gold);background:var(--bg);padding:12px 14px;border-radius:0 8px 8px 0}
+.callout b{display:block;color:var(--navy);margin-bottom:3px}
+table.scen{width:100%;border-collapse:collapse;font-size:13px}
+table.scen th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);border-bottom:2px solid var(--navy);padding:8px}
+table.scen td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.scen tr.rec td{background:#fff8e1;font-weight:500}
+table.scen tr.rec td:first-child{border-left:4px solid var(--gold)}
+.tag{display:inline-block;background:var(--gold);color:var(--navy);font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:10px;margin-left:6px;vertical-align:1px}
+.math{width:100%;border-collapse:collapse;font-size:13px}
+.math td,.math th{padding:8px;border-bottom:1px solid var(--line)}
+.math th{text-align:left;font-size:11.5px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
+.math tr.tot td{font-weight:700;color:var(--navy);border-top:2px solid var(--navy)}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:10px;position:relative}
+.step{padding:14px 12px 12px;border-top:4px solid var(--navy);position:relative}
+.step:nth-child(odd){background:var(--bg)}
+.step .d{font-size:11.5px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.06em}
+.step .t{font-weight:600;color:var(--navy);margin:3px 0}
+.step .x{font-size:12.3px;color:var(--ink2)}
+ul.tight{margin:6px 0 0;padding-left:18px}ul.tight li{margin-bottom:6px}
+.verify{background:#fff8e1;border:1px solid #f1dc9a;border-radius:10px;padding:14px 18px;font-size:13px}
+.netstrip{margin-top:14px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:1px solid var(--gold);background:#fff8e1;border-radius:10px;padding:12px 18px}
+.netstrip span{color:var(--navy);font-weight:600}.netstrip b{font-size:22px;color:var(--navy)}.netstrip .ns{font-weight:400;color:var(--ink2);font-size:12.5px;margin-left:auto}
+table.net{width:100%;border-collapse:collapse;font-size:13.5px}
+table.net td{padding:7px 4px;border-bottom:1px solid var(--line)}
+table.net td.r{text-align:right;white-space:nowrap}
+table.net tr.h td{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--gold);font-weight:700;border-bottom:2px solid var(--navy);padding-top:14px}
+table.net tr.sub td{font-weight:600;background:var(--bg)}
+table.net tr.tot td{font-weight:700;color:var(--navy);border-top:2px solid var(--navy);font-size:15px}
+.netbox{background:var(--navy);color:#fff;border-radius:12px;padding:22px 24px}
+.netbox .k{color:var(--gold);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.netbox .v{font-size:34px;font-weight:700;margin:4px 0 14px}
+.netbox table{width:100%;border-collapse:collapse;font-size:13.5px}
+.netbox td{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.netbox td.r{text-align:right}
+.netbox tr.t td{border-bottom:none;border-top:2px solid var(--gold);font-weight:700;color:var(--gold);font-size:15px}
+.netbox .s{font-size:12px;color:#c8d1dc;margin-top:12px}
+footer{background:var(--navy);color:#fff;padding:24px 44px;display:flex;gap:22px;align-items:center}
+footer .bar{width:2px;align-self:stretch;background:var(--gold)}
+footer .n{font-weight:700;font-size:17px}
+footer .t{color:var(--gold);font-size:13px}
+footer .c{font-size:13px}
+footer .o{font-size:12px;color:#aab6c4}
+.disc{font-size:11px;color:var(--ink2);padding:14px 44px 22px;background:#fff}
+@media (max-width:820px){.hero,.stats,.callouts{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.timeline{grid-template-columns:1fr}section,header,footer{padding-left:20px;padding-right:20px}table.comps{display:block;overflow-x:auto}}
+@media print{body{background:#fff}section{break-inside:avoid;page-break-inside:avoid}.chart{break-inside:avoid}header,footer,table.comps th,.tile.main{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Sales Analysis &amp; Pricing Recommendation</div>
+  <h1>11658 Boldface Dr, Orlando, FL 32832</h1>
+  <div class="sub">Storey Park, Lake Nona &nbsp;|&nbsp; 4 Bedrooms &nbsp;|&nbsp; 2.5 Baths &nbsp;|&nbsp; 1,992 Sq Ft &nbsp;|&nbsp; Townhome &nbsp;|&nbsp; Built 2024</div>
+  <div class="meta">Prepared December 1, 2026 by Rebeca Lima, Verandah Properties LLC &nbsp;|&nbsp; Data: Stellar MLS, Storey Park actives, pendings and solds, last 180 days</div>
+</header>
+
+<section>
+  <h2><span class="num">01</span>The Bottom Line</h2>
+  <p class="lead">Storey Park has a lot of townhome inventory and very few sales. Homes priced at the top of their segment sit for months. The one home priced sharply went under contract in 7 days. Your home's best strategy is to be the clear best-value 4-bedroom in the community from day one.</p>
+  <div class="hero">
+    <div class="tile main"><div class="k">Recommended List Price</div><div class="v">$409,900</div><div class="s">$205.77 per sq ft</div></div>
+    <div class="tile"><div class="k">Expected Sale Price</div><div class="v">$400K to $410K</div><div class="s">Before any buyer closing cost credit</div></div>
+    <div class="tile"><div class="k">Expected Days to Contract</div><div class="v">14 to 30</div><div class="s">If priced as recommended</div></div>
+    <div class="tile"><div class="k">List to Closing</div><div class="v">45 to 75 days</div><div class="s">Comps closed 37 to 50 days after contract</div></div>
+  </div>
+  <div class="netstrip"><span>Estimated net to seller at $409,900</span><b>$382,113.40</b><span class="ns">See section 08 for the full closing cost breakdown</span></div>
+</section>
+
+<section>
+  <h2><span class="num">02</span>Storey Park Market Snapshot</h2>
+  <p class="lead">Townhomes in Storey Park, last 180 days, as of December 1, 2026.</p>
+  <div class="stats">
+    <div class="stat"><div class="v">10</div><div class="k">Active listings</div></div>
+    <div class="stat"><div class="v">0</div><div class="k">Pending / under contract</div></div>
+    <div class="stat"><div class="v">2</div><div class="k">Closed sales in 180 days</div></div>
+    <div class="stat"><div class="v">~30 mo.</div><div class="k">Supply of inventory (6 mo. is balanced)</div></div>
+    <div class="stat"><div class="v">86</div><div class="k">Median days on market, actives</div></div>
+    <div class="stat"><div class="v">3 of 10</div><div class="k">Actives already reduced ($10K to $15K)</div></div>
+    <div class="stat"><div class="v">0</div><div class="k">4-bedroom sales in 180 days (3 listed, none under contract)</div></div>
+    <div class="stat"><div class="v">4.4%</div><div class="k">Seller credit paid on the last sale ($18,000)</div></div>
+  </div>
+  <div class="callouts">
+    <div class="callout"><b>This is a buyer's market</b>About 30 months of inventory means buyers have choices and time. They are not competing with each other, so they compare every listing on price.</div>
+    <div class="callout"><b>Price decides speed</b>11633 Fiction Ave was listed at the lowest price per sq ft in the community and went under contract in 7 days at full price, with no seller credit.</div>
+    <div class="callout"><b>Overpricing costs more</b>12023 Prologue Ave started at $420,000. It took 166 days, a $14,100 price cut and an $18,000 seller credit to close. That left the seller netting $392,000.</div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">03</span>Comparable Properties</h2>
+  <p class="lead">All Storey Park townhomes active, pending or sold in the last 180 days. Rows in blue are the 4-bedroom, 1,992 sq ft plan, the same size as your home, and your direct competition.</p>
+  <table class="comps">
+    <thead><tr><th>Address</th><th>Status</th><th class="c">Bd/Ba</th><th class="r">Sq Ft</th><th class="c">Built</th><th class="r">Orig. Price</th><th class="r">List Price</th><th class="r">Sold Price</th><th class="r">$/SqFt</th><th class="r">CDOM</th><th>Notes</th></tr></thead>
+    <tbody>
+    <tr class="subject"><td><b>11658 Boldface Dr</b><br><span class="mls">Subject property</span></td><td><span class="pill p-subj">Subject</span></td><td class="c">4/2.5</td><td class="r">1,992</td><td class="c">2024</td><td class="r">&ndash;</td><td class="r"><b>$409,900</b></td><td class="r">&ndash;</td><td class="r">$206</td><td class="r">&ndash;</td><td class="note">Recommended list price</td></tr>
+    <tr class=""><td><b>11715 Boldface Dr</b><br><span class="mls">O6455377</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,632</td><td class="c">2024</td><td class="r">$399,900</td><td class="r">$399,900</td>
+<td class="r">&ndash;</td><td class="r">$245</td><td class="r"><b>21</b></td><td class="note">Vacant; virtually staged</td></tr><tr class=""><td><b>11479 Listening Dr</b><br><span class="mls">O6455026</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,636</td><td class="c">2022</td><td class="r">$400,000</td><td class="r">$400,000</td>
+<td class="r">&ndash;</td><td class="r">$244</td><td class="r"><b>27</b></td><td class="note">Owner-occupied; quartz, no carpet, Tesla charger</td></tr><tr class=""><td><b>11730 Boldface Dr</b><br><span class="mls">O6447124</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,717</td><td class="c">2024</td><td class="r">$400,000</td><td class="r">$404,875</td>
+<td class="r">&ndash;</td><td class="r">$236</td><td class="r"><b>57</b></td><td class="note">SHORT SALE, price not bank approved</td></tr><tr class=""><td><b>11758 Boldface Dr</b><br><span class="mls">S5155001</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,717</td><td class="c">2024</td><td class="r">$417,900</td><td class="r">$417,900</td>
+<td class="r">&ndash;</td><td class="r">$243</td><td class="r"><b>119</b></td><td class="note">Tenant-occupied</td></tr><tr class=""><td><b>11245 Listening Dr</b><br><span class="mls">S5141730</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,615</td><td class="c">2023</td><td class="r">$429,995</td><td class="r">$419,995</td>
+<td class="r">&ndash;</td><td class="r">$260</td><td class="r"><b>321</b></td><td class="note">Owner-occupied; hot tub; reduced $10,000</td></tr><tr class="four"><td><b>11670 Boldface Dr</b><br><span class="mls">O6446198</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">4/2.5</td><td class="r">1,992</td><td class="c">2024</td><td class="r">$435,000</td><td class="r">$420,000</td>
+<td class="r">&ndash;</td><td class="r">$211</td><td class="r"><b>62</b></td><td class="note">Tenant lease through 8/31/2027; investor-only; reduced $15,000</td></tr><tr class="four"><td><b>11924 Boldface Dr</b><br><span class="mls">S5148078</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">4/2.5</td><td class="r">1,992</td><td class="c">2022</td><td class="r">$435,000</td><td class="r">$425,000</td>
+<td class="r">&ndash;</td><td class="r">$213</td><td class="r"><b>228</b></td><td class="note">Owner-occupied; updated; reduced $10,000</td></tr><tr class="four"><td><b>11473 Listening Dr</b><br><span class="mls">S5155798</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">4/2.5</td><td class="r">1,992</td><td class="c">2022</td><td class="r">$429,900</td><td class="r">$429,900</td>
+<td class="r">&ndash;</td><td class="r">$216</td><td class="r"><b>236</b></td><td class="note">Owner-occupied; relisted (ADOM 102 / CDOM 236)</td></tr><tr class=""><td><b>11811 Pulitzer Pl</b><br><span class="mls">O6433321</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,717</td><td class="c">2019</td><td class="r">$430,000</td><td class="r">$430,000</td>
+<td class="r">&ndash;</td><td class="r">$250</td><td class="r"><b>109</b></td><td class="note">New lease from 12/15 at $2,800/mo; hot tub</td></tr><tr class=""><td><b>12079 Prologue Ave</b><br><span class="mls">O6453165</span></td><td><span class="pill p-act">Active</span></td>
+<td class="c">3/2.5</td><td class="r">1,717</td><td class="c">2019</td><td class="r">$439,900</td><td class="r">$439,900</td>
+<td class="r">&ndash;</td><td class="r">$256</td><td class="r"><b>21</b></td><td class="note">Vacant; end unit, corner lot</td></tr><tr class="sold"><td><b>11633 Fiction Ave</b><br><span class="mls">O6405248</span></td><td><span class="pill p-sold">Sold</span></td>
+<td class="c">3/2.5</td><td class="r">1,636</td><td class="c">2018</td><td class="r">$369,990</td><td class="r">$369,990</td>
+<td class="r">$369,990</td><td class="r">$226</td><td class="r"><b>7</b></td><td class="note">Sold 6/18/2026; VA; $0 seller credit</td></tr><tr class="sold"><td><b>12023 Prologue Ave</b><br><span class="mls">S5142038</span></td><td><span class="pill p-sold">Sold</span></td>
+<td class="c">3/2.5</td><td class="r">1,636</td><td class="c">2019</td><td class="r">$420,000</td><td class="r">$405,900</td>
+<td class="r">$410,000</td><td class="r">$251</td><td class="r"><b>166</b></td><td class="note">Sold 8/24/2026; $18,000 seller credit (net $392,000)</td></tr>
+    </tbody>
+  </table>
+  <p class="lead" style="margin-top:10px;font-size:12px">$/SqFt uses the sold price for closed sales and the list price for actives. CDOM = cumulative days on market.</p>
+</section>
+
+<section>
+  <h2><span class="num">04</span>Days on Market: How Fast Homes Are Selling</h2>
+  <p class="lead">Cumulative days on market for every listing. The gold band marks the 14 to 30 day target for your home.</p>
+  <div class="chart">
+    <div class="legend"><span><i style="background:#00b894"></i>Sold (last 180 days)</span><span><i style="background:#f47230"></i>Active 3BR</span><span><i style="background:#257de0"></i>Active 4BR (direct competition)</span></div>
+    <svg viewBox="0 0 760 410" role="img" aria-label="Cumulative days on market by listing"><rect x="192.5" y="10" width="25.7" height="370" fill="#C9A227" opacity="0.16"/><text x="205.3" y="380" text-anchor="middle" class="tick" dy="-4">target</text><line x1="170.0" x2="170.0" y1="10" y2="380" class="grid"/><text x="170.0" y="396" text-anchor="middle" class="tick">0</text><line x1="218.2" x2="218.2" y1="10" y2="380" class="grid"/><text x="218.2" y="396" text-anchor="middle" class="tick">30</text><line x1="266.4" x2="266.4" y1="10" y2="380" class="grid"/><text x="266.4" y="396" text-anchor="middle" class="tick">60</text><line x1="314.5" x2="314.5" y1="10" y2="380" class="grid"/><text x="314.5" y="396" text-anchor="middle" class="tick">90</text><line x1="459.1" x2="459.1" y1="10" y2="380" class="grid"/><text x="459.1" y="396" text-anchor="middle" class="tick">180</text><line x1="603.6" x2="603.6" y1="10" y2="380" class="grid"/><text x="603.6" y="396" text-anchor="middle" class="tick">270</text><g><title>11633 Fiction Ave: 7 days on market (Sold, 3 BR, $369,990)</title><rect x="170" y="14" width="11.2" height="20" rx="4" fill="#00b894"/><rect x="0" y="10" width="760" height="30" fill="transparent"/><text x="162" y="29.0" text-anchor="end" class="lbl">11633 Fiction Ave</text><text x="187.2" y="29.0" class="val">7</text></g><g><title>11715 Boldface Dr: 21 days on market (Active, 3 BR, $399,900)</title><rect x="170" y="44" width="33.7" height="20" rx="4" fill="#f47230"/><rect x="0" y="40" width="760" height="30" fill="transparent"/><text x="162" y="59.0" text-anchor="end" class="lbl">11715 Boldface Dr</text><text x="209.7" y="59.0" class="val">21</text></g><g><title>12079 Prologue Ave: 21 days on market (Active, 3 BR, $439,900)</title><rect x="170" y="74" width="33.7" height="20" rx="4" fill="#f47230"/><rect x="0" y="70" width="760" height="30" fill="transparent"/><text x="162" y="89.0" text-anchor="end" class="lbl">12079 Prologue Ave</text><text x="209.7" y="89.0" class="val">21</text></g><g><title>11479 Listening Dr: 27 days on market (Active, 3 BR, $400,000)</title><rect x="170" y="104" width="43.4" height="20" rx="4" fill="#f47230"/><rect x="0" y="100" width="760" height="30" fill="transparent"/><text x="162" y="119.0" text-anchor="end" class="lbl">11479 Listening Dr</text><text x="219.4" y="119.0" class="val">27</text></g><g><title>11730 Boldface Dr: 57 days on market (Active, 3 BR, $404,875)</title><rect x="170" y="134" width="91.5" height="20" rx="4" fill="#f47230"/><rect x="0" y="130" width="760" height="30" fill="transparent"/><text x="162" y="149.0" text-anchor="end" class="lbl">11730 Boldface Dr</text><text x="267.5" y="149.0" class="val">57</text></g><g><title>11670 Boldface Dr: 62 days on market (Active, 4 BR, $420,000)</title><rect x="170" y="164" width="99.6" height="20" rx="4" fill="#257de0"/><rect x="0" y="160" width="760" height="30" fill="transparent"/><text x="162" y="179.0" text-anchor="end" class="lbl">11670 Boldface Dr</text><text x="275.6" y="179.0" class="val">62</text></g><g><title>11811 Pulitzer Pl: 109 days on market (Active, 3 BR, $430,000)</title><rect x="170" y="194" width="175.1" height="20" rx="4" fill="#f47230"/><rect x="0" y="190" width="760" height="30" fill="transparent"/><text x="162" y="209.0" text-anchor="end" class="lbl">11811 Pulitzer Pl</text><text x="351.1" y="209.0" class="val">109</text></g><g><title>11758 Boldface Dr: 119 days on market (Active, 3 BR, $417,900)</title><rect x="170" y="224" width="191.1" height="20" rx="4" fill="#f47230"/><rect x="0" y="220" width="760" height="30" fill="transparent"/><text x="162" y="239.0" text-anchor="end" class="lbl">11758 Boldface Dr</text><text x="367.1" y="239.0" class="val">119</text></g><g><title>12023 Prologue Ave: 166 days on market (Sold, 3 BR, $410,000)</title><rect x="170" y="254" width="266.6" height="20" rx="4" fill="#00b894"/><rect x="0" y="250" width="760" height="30" fill="transparent"/><text x="162" y="269.0" text-anchor="end" class="lbl">12023 Prologue Ave</text><text x="442.6" y="269.0" class="val">166</text></g><g><title>11924 Boldface Dr: 228 days on market (Active, 4 BR, $425,000)</title><rect x="170" y="284" width="366.2" height="20" rx="4" fill="#257de0"/><rect x="0" y="280" width="760" height="30" fill="transparent"/><text x="162" y="299.0" text-anchor="end" class="lbl">11924 Boldface Dr</text><text x="542.2" y="299.0" class="val">228</text></g><g><title>11473 Listening Dr: 236 days on market (Active, 4 BR, $429,900)</title><rect x="170" y="314" width="379.0" height="20" rx="4" fill="#257de0"/><rect x="0" y="310" width="760" height="30" fill="transparent"/><text x="162" y="329.0" text-anchor="end" class="lbl">11473 Listening Dr</text><text x="555.0" y="329.0" class="val">236</text></g><g><title>11245 Listening Dr: 321 days on market (Active, 3 BR, $419,995)</title><rect x="170" y="344" width="515.5" height="20" rx="4" fill="#f47230"/><rect x="0" y="340" width="760" height="30" fill="transparent"/><text x="162" y="359.0" text-anchor="end" class="lbl">11245 Listening Dr</text><text x="691.5" y="359.0" class="val">321</text></g></svg>
+  </div>
+  <div class="callouts">
+    <div class="callout"><b>The 4-bedrooms are stuck</b>The three 1,992 sq ft homes are asking $420,000 to $429,900 and have been on the market 62, 228 and 236 days. Two have already cut their price. None are under contract.</div>
+    <div class="callout"><b>Sharp pricing gets attention</b>The two newest listings, 11715 Boldface ($399,900) and 11479 Listening ($400,000), came in at the bottom of the market. Buyers in Storey Park are shopping around $400,000.</div>
+    <div class="callout"><b>What it means for your home</b>At $409,900 your home would be the lowest-priced 4-bedroom by $10,100 and only about $10,000 above the cheapest 3-bedrooms. Buyers get a 4th bedroom and 360 more sq ft for very little extra.</div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">05</span>Price vs. Size</h2>
+  <p class="lead">Larger homes in Storey Park sell for a lower price per sq ft. Buyers pay for the extra bedroom, but only up to a point.</p>
+  <div class="chart">
+    <div class="legend"><span><i style="background:#00b894"></i>Sold (last 180 days)</span><span><i style="background:#f47230"></i>Active 3BR</span><span><i style="background:#257de0"></i>Active 4BR (direct competition)</span><span><i class="star"></i>Subject (recommended price)</span></div>
+    <svg viewBox="0 0 760 380" role="img" aria-label="Price versus square footage"><line x1="70" x2="730" y1="330.0" y2="330.0" class="grid"/><text x="62" y="334.0" text-anchor="end" class="tick">$360K</text><line x1="70" x2="730" y1="257.1" y2="257.1" class="grid"/><text x="62" y="261.1" text-anchor="end" class="tick">$380K</text><line x1="70" x2="730" y1="184.1" y2="184.1" class="grid"/><text x="62" y="188.1" text-anchor="end" class="tick">$400K</text><line x1="70" x2="730" y1="111.2" y2="111.2" class="grid"/><text x="62" y="115.2" text-anchor="end" class="tick">$420K</text><line x1="70" x2="730" y1="38.2" y2="38.2" class="grid"/><text x="62" y="42.2" text-anchor="end" class="tick">$440K</text><text x="99.3" y="348" text-anchor="middle" class="tick">1,600</text><text x="246.0" y="348" text-anchor="middle" class="tick">1,700</text><text x="392.7" y="348" text-anchor="middle" class="tick">1,800</text><text x="539.3" y="348" text-anchor="middle" class="tick">1,900</text><text x="686.0" y="348" text-anchor="middle" class="tick">2,000</text><text x="400.0" y="372" text-anchor="middle" class="tick">Heated sq ft</text><g><title>11715 Boldface Dr: $399,900 | 1,632 sf | $245/sf | 21 days | Active</title><circle cx="146.3" cy="184.5" r="13" fill="transparent"/><circle cx="146.3" cy="184.5" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>11479 Listening Dr: $400,000 | 1,636 sf | $244/sf | 27 days | Active</title><circle cx="152.1" cy="184.1" r="13" fill="transparent"/><circle cx="152.1" cy="184.1" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>11730 Boldface Dr: $404,875 | 1,717 sf | $236/sf | 57 days | Active</title><circle cx="270.9" cy="166.3" r="13" fill="transparent"/><circle cx="270.9" cy="166.3" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>11758 Boldface Dr: $417,900 | 1,717 sf | $243/sf | 119 days | Active</title><circle cx="270.9" cy="118.8" r="13" fill="transparent"/><circle cx="270.9" cy="118.8" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>11245 Listening Dr: $419,995 | 1,615 sf | $260/sf | 321 days | Active</title><circle cx="121.3" cy="111.2" r="13" fill="transparent"/><circle cx="121.3" cy="111.2" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>11670 Boldface Dr: $420,000 | 1,992 sf | $211/sf | 62 days | Active</title><circle cx="674.3" cy="111.2" r="13" fill="transparent"/><circle cx="674.3" cy="111.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/></g><g><title>11924 Boldface Dr: $425,000 | 1,992 sf | $213/sf | 228 days | Active</title><circle cx="674.3" cy="92.9" r="13" fill="transparent"/><circle cx="674.3" cy="92.9" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/></g><g><title>11473 Listening Dr: $429,900 | 1,992 sf | $216/sf | 236 days | Active</title><circle cx="674.3" cy="75.1" r="13" fill="transparent"/><circle cx="674.3" cy="75.1" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/></g><g><title>11811 Pulitzer Pl: $430,000 | 1,717 sf | $250/sf | 109 days | Active</title><circle cx="270.9" cy="74.7" r="13" fill="transparent"/><circle cx="270.9" cy="74.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>12079 Prologue Ave: $439,900 | 1,717 sf | $256/sf | 21 days | Active</title><circle cx="270.9" cy="38.6" r="13" fill="transparent"/><circle cx="270.9" cy="38.6" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/></g><g><title>11633 Fiction Ave: $369,990 | 1,636 sf | $226/sf | 7 days | Sold</title><circle cx="152.1" cy="293.6" r="13" fill="transparent"/><circle cx="152.1" cy="293.6" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/></g><g><title>12023 Prologue Ave: $410,000 | 1,636 sf | $251/sf | 166 days | Sold</title><circle cx="152.1" cy="147.6" r="13" fill="transparent"/><circle cx="152.1" cy="147.6" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/></g><g><title>12023 Prologue Ave net of $18,000 credit: $392,000 ($240/sf)</title><circle cx="152.1" cy="213.3" r="6" fill="#fff" stroke="#00b894" stroke-width="2"/></g><text x="162.1" y="217.3" class="ann">net after $18K credit</text><text x="162.1" y="297.6" class="ann">sold in 7 days</text><g><title>11658 Boldface Dr (subject) at recommended $409,900 ($206/sf)</title><path d="M674.3,138.0 L677.3,145.0 L684.3,145.0 L678.8,150.0 L681.3,157.0 L674.3,153.0 L667.3,157.0 L669.8,150.0 L664.3,145.0 L671.3,145.0 Z" fill="#C9A227" stroke="#0C1D2F" stroke-width="1.5"/></g><text x="660.3" y="152.0" text-anchor="end" class="ann b">Subject @ $409,900</text><text x="660.3" y="96.9" text-anchor="end" class="ann">4BR actives: 62 to 236 days</text></svg>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">06</span>How We Arrived at the Price</h2>
+  <div class="grid2">
+    <div>
+      <p class="lead" style="margin-bottom:8px"><b>A. Adjusted closed sales.</b> No 4-bedroom has sold in Storey Park in the last 180 days. So we started from the two 3-bedroom sales and adjusted them up for size and age.</p>
+      <table class="math">
+        <tr><th></th><th class="r">11633 Fiction</th><th class="r">12023 Prologue</th></tr>
+        <tr><td>Sold price (net of seller credit)</td><td class="r">$369,990</td><td class="r">$392,000</td></tr>
+        <tr><td>Size: +356 sq ft at ~$50/sq ft*</td><td class="r">+$17,800</td><td class="r">+$17,800</td></tr>
+        <tr><td>Age: 2024 vs. 2018 / 2019</td><td class="r">+$6,000</td><td class="r">+$5,000</td></tr>
+        <tr class="tot"><td>Indicated value</td><td class="r">$393,790</td><td class="r">$414,800</td></tr>
+      </table>
+      <p style="font-size:11.5px;color:var(--ink2);margin-top:6px">*Market-derived. The 4-bedroom actives ask on average about $18,300 more than the 1,615 to 1,636 sq ft 3-bedroom actives, which works out to about $50 for each extra sq ft.</p>
+    </div>
+    <div>
+      <p class="lead" style="margin-bottom:8px"><b>B. Competition ceiling.</b> Buyers will compare your home with every 4-bedroom on the market.</p>
+      <ul class="tight">
+        <li>The three competing 4-bedrooms at <b>$420,000 to $429,900</b> have had no offers that held in 62 to 236 days. That sets a practical ceiling <b>below $420,000</b>.</li>
+        <li>11670 Boldface (same size, also 2024) is at $420,000 but is leased through August 2027. That limits it to investors. <b>Your home can reach owner-occupants, FHA and VA buyers too.</b></li>
+        <li>The 11730 Boldface short sale (1,717 sq ft, 2024, $404,875) is likely to appeal to bargain hunters. Short sales take longer, though, and need bank approval.</li>
+      </ul>
+      <p style="margin-top:12px"><b>Conclusion:</b> The indicated value is about <b>$394,000 to $415,000</b>. Listing at <b>$409,900</b> puts your home at the top of what the closed sales support while staying clearly below every competing 4-bedroom.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">07</span>Pricing Scenarios &amp; Expected Days on Market</h2>
+  <table class="scen">
+    <thead><tr><th>List Price</th><th>$/SqFt</th><th>Position in Market</th><th>Expected Days to Contract</th><th>Likely Outcome</th></tr></thead>
+    <tbody>
+      <tr><td><b>$399,900</b></td><td>$200.75</td><td>Same price as the cheapest 3-bedrooms</td><td><b>7 to 21 days</b></td><td>Fastest sale and strongest buyer response. Most likely to sell at or near list price with few concessions. May leave a little money on the table.</td></tr>
+      <tr class="rec"><td><b>$409,900</b><span class="tag">RECOMMENDED</span></td><td>$205.77</td><td>Lowest-priced 4-bedroom by $10,100</td><td><b>14 to 30 days</b></td><td>Clear best value in its category. Expect offers in the $400,000 to $410,000 range. Buyers may ask for a 2% to 3% closing cost credit.</td></tr>
+      <tr><td><b>$419,900</b></td><td>$210.79</td><td>Matches the 4-bedroom next door (11670)</td><td><b>60 to 120 days</b></td><td>Blends in with the stale 4-bedroom listings. Likely needs a price reduction to around $409,900 within 30 to 45 days.</td></tr>
+      <tr><td><b>$429,900+</b></td><td>$215.81+</td><td>Top of the 4-bedroom range</td><td><b>120 to 240+ days</b></td><td>Repeats what 11924 and 11473 Listening are going through. Probably ends with price cuts and a larger seller credit, similar to 12023 Prologue.</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:12.5px;color:var(--ink2);margin-top:12px"><b>Cost of waiting:</b> Storey Park HOA fees run about $495 to $501 per month, and the CDD assessment is about $1,100 to $1,250 per year. Taxes on newer units are around $7,800 to $8,800 per year. That is roughly <b>$1,300+ per month before the mortgage</b>. A home that sits 4 extra months can cost more than the difference between the $409,900 and $429,900 strategies.</p>
+</section>
+
+<section>
+  <h2><span class="num">08</span>Estimated Closing Costs &amp; Seller Net Proceeds</h2>
+  <p class="lead">Based on the title company's seller net sheet for a conventional sale at the recommended price of $409,900, with an estimated closing date of January 29, 2027.</p>
+  <div class="grid2">
+    <div>
+      <table class="net">
+        <tr class="h"><td>Title Fees</td><td></td></tr>
+        <tr><td>Owner's title policy</td><td class="r">$2,125.00</td></tr>
+        <tr><td>Settlement fee</td><td class="r">$599.00</td></tr>
+        <tr><td>Title search</td><td class="r">$75.00</td></tr>
+        <tr><td>Municipal lien search</td><td class="r">$165.00</td></tr>
+        <tr><td>Technology fee</td><td class="r">$28.00</td></tr>
+        <tr><td>FedEx</td><td class="r">$30.00</td></tr>
+        <tr><td>Tax analysis fee (encouraged, not required)</td><td class="r">$155.00</td></tr>
+        <tr class="sub"><td>Subtotal, title fees</td><td class="r">$3,177.00</td></tr>
+        <tr class="h"><td>Other Fees</td><td></td></tr>
+        <tr><td>Documentary stamp tax (0.70%)</td><td class="r">$2,869.30</td></tr>
+        <tr><td>Brokerage transaction fee</td><td class="r">$299.00</td></tr>
+        <tr><td>HOA estoppel</td><td class="r">$300.00</td></tr>
+        <tr><td>Buyer broker fee (2.5%)</td><td class="r">$10,247.50</td></tr>
+        <tr><td>Seller broker fee (2.5%)</td><td class="r">$10,247.50</td></tr>
+        <tr class="sub"><td>Subtotal, other fees</td><td class="r">$23,963.30</td></tr>
+        <tr class="tot"><td>Total closing costs</td><td class="r">$27,140.30</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="netbox">
+        <div class="k">Estimated Net at Close</div>
+        <div class="v">$382,113.40</div>
+        <table>
+          <tr><td>Sales price</td><td class="r">$409,900.00</td></tr>
+          <tr><td>Less total closing costs</td><td class="r">&minus;$27,140.30</td></tr>
+          <tr><td>Less prorated property taxes owed</td><td class="r">&minus;$646.30</td></tr>
+          <tr><td>Less mortgage payoff</td><td class="r">$0.00</td></tr>
+          <tr class="t"><td>Net proceeds to seller</td><td class="r">$382,113.40</td></tr>
+        </table>
+        <div class="s">Closing costs total about 6.6% of the sales price. Net proceeds are about 93.2% of the sales price.</div>
+      </div>
+      <p style="font-size:12px;color:var(--ink2);margin-top:14px">Estimate prepared by the title company on December 2, 2026. Final figures will depend on the actual contract price, financing, closing date, any negotiated credits or repairs, and final HOA, tax and lien amounts.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">09</span>Projected Timeline at $409,900</h2>
+  <div class="timeline">
+    <div class="step"><div class="d">Day 0</div><div class="t">Go live</div><div class="x">Professional photos, 3D tour and video. List Thursday to catch the first weekend.</div></div>
+    <div class="step"><div class="d">Days 1 to 10</div><div class="t">Peak showings</div><div class="x">New listings get the most views in the first 7 to 10 days. Hold an open house the first weekend.</div></div>
+    <div class="step"><div class="d">Day 14</div><div class="t">Checkpoint</div><div class="x">Review showings, feedback and online views. If showings are strong but no offers come in, review condition and terms.</div></div>
+    <div class="step"><div class="d">Days 14 to 30</div><div class="t">Under contract</div><div class="x">The target window. If there are no offers by day 21 to 30, adjust to $399,900 rather than waiting.</div></div>
+    <div class="step"><div class="d">+37 to 50 days</div><div class="t">Closing</div><div class="x">Based on Storey Park closings (VA 37 days; conventional / other 50 days after contract).</div></div>
+  </div>
+  <p style="font-size:12.5px;color:var(--ink2);margin-top:14px"><b>Seasonal note:</b> Mid-December through New Year's is usually the slowest stretch for showings. If the home goes live in December, expect the first week or two to be slower. Activity typically picks up from the second week of January.</p>
+</section>
+
+<section>
+  <h2><span class="num">10</span>Strategy to Stand Out</h2>
+  <div class="grid2">
+    <ul class="tight">
+      <li><b>Lead with "newest 4-bedroom, move-in ready."</b> 2024 construction, 1,992 sq ft and 4 bedrooms. The other 2024 four-bedroom is leased until 2027.</li>
+      <li><b>Feature the layout.</b> The comparable 1,992 sq ft listings describe a first-floor primary suite and an upstairs loft. If your home has the same plan, that is a strong selling point for families and multi-generational buyers.</li>
+      <li><b>Highlight the HOA value.</b> The HOA includes cable, internet, lawn care and exterior maintenance, and there are resort-style amenities. Also mention the A-rated school zoning (Sun Blaze, Innovation Middle and High).</li>
+    </ul>
+    <ul class="tight">
+      <li><b>Mention any remaining builder warranty.</b> Many buyers compare resales with new construction, so warranty coverage helps close that gap.</li>
+      <li><b>Plan for a credit, but don't advertise it.</b> The last sale paid 4.4% in credits. Pricing at $409,900 lets you negotiate a 2% to 3% credit if needed and still net in line with the market.</li>
+      <li><b>Presentation matters.</b> With 10 competing listings, the home should show clean, bright and vacant or neatly staged. Two competitors are using virtual staging.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div style="font-size:30px">&#8962;</div>
+  <div class="bar"></div>
+  <div>
+    <div class="n">Rebeca Lima</div>
+    <div class="t">Realtor&reg; | Licensed in Florida</div>
+    <div class="c">Cell &amp; WhatsApp: +1 (407) 800-5654</div>
+    <div class="o">Verandah Properties LLC</div>
+  </div>
+</footer>
+<div class="disc">This is an opinion of value / comparative market analysis and should not be considered an appraisal. It was not prepared following the Uniform Standards of Professional Appraisal Practice. Market data from Stellar MLS as of December 1, 2026, and deemed reliable but not guaranteed. Days on market estimates are projections based on current conditions and are not a guarantee of sale timing or price.</div>
+</div>
+</body>
+</html>
